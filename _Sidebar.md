@@ -1,1 +1,1 @@
-点击上述 [Page] 查看WiKi详细内容
+RM-Referee-Aid相关WiKi
