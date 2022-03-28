@@ -1,1 +1,1 @@
-相关WiKi见右方，点击即可看到相关WiKi
+相关WiKi见右方，点击 [Page] 即可看到相关WiKi
